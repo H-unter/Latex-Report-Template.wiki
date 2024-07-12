@@ -1,0 +1,1 @@
+![JCU logo](https://d30mzt1bxg5llt.cloudfront.net/public/uploads/images/_signatoryLogo/JCU-Logo-Vertical-RGB.png)
