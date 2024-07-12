@@ -1,1 +1,1 @@
-![JCU logo](https://d30mzt1bxg5llt.cloudfront.net/public/uploads/images/_signatoryLogo/JCU-Logo-Vertical-RGB.png)
+![](https://www.alexotos.com/wp-content/uploads/2020/03/otos-x-tkc-_-no-logo.jpg)
