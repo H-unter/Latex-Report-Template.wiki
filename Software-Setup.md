@@ -5,6 +5,8 @@
 
 Go to [Overleaf](https://www.overleaf.com/project) and make a new project. Either paste in my template or make your own. Use the web editor
 
+Here is a [YouTube playlist](https://www.youtube.com/playlist?list=PLHXZ9OQGMqxcWWkx2DMnQmj5os2X5ZR73) that I found pretty informative. They're good videos, but there are a lot and you may opt to watch the video at 2x speed.
+
 # Visual studio code (local)
 
 here are a couple nice resources:
