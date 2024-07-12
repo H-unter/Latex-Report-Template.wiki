@@ -1,11 +1,11 @@
 > [!TIP]
 > It is recommended that you mess around in Overleaf yourself before using this template to test the waters.
 
-# Overleaf
+# Overleaf (browser)
 
 Go to [Overleaf](https://www.overleaf.com/project) and make a new project. Either paste in my template or make your own. Use the web editor
 
-# Local
+# Visual studio code (local)
 
 here are a couple nice resources:
 
