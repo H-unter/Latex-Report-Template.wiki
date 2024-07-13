@@ -32,6 +32,7 @@ I configure it to ignore the file types I always ignore. For me I have added the
 **/*.lot
 **/*.out
 **/*.synctex.gz
+**/*.synctex(busy)
 **/*.toc
 ```
 
