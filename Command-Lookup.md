@@ -21,20 +21,32 @@ this custom command is shorthand for this default syntax, you may prefer if this
 
 # Math
 
-To use math, you should encase all math in either an align or an equation environment. The `&` denotes a point in your equation where you want above and below to align. Usually it looks cleaner if your equations are neatly aligned by their `=` sign.
+To incorporate math expressions in your document, you should encase all math in either an `align` or an `equation` environment. The `&` symbol denotes a point in your equation where you want alignment between lines. Usually, it looks cleaner if your equations are neatly aligned by their = sign.
+
+For single-line equations, use the `equation` environment:
 ```latex
 \begin{equation}
-    LHS = RHS
+    LHS = RHS \label{equation_name}
 \end{equation}
-
-% or, for multiple lines 
-\begin{align}
+```
+For multiple lines of equations without labels, use the `align*` environment:
+```latex
+\begin{align*}
     LHS &= RHS \\
     LHS &= RHS \\
     LHS &= RHS
+\end{align*}
+```
+
+If you want a multi-line environment where you label some of the lines, you can use the `align` environment and selectively suppress numbering with `\notag`:
+
+```latex
+\begin{align}
+    LHS &= RHS \label{first_line} \\
+    LHS &= RHS \notag \\
+    LHS &= RHS \notag \\
+    LHS &= RHS \label{last_line}
 \end{align}
-
-
 ```
 
 # Tables
