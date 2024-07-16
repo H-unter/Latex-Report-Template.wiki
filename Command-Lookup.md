@@ -51,3 +51,56 @@ If you want a multi-line environment where you label some of the lines, you can 
 
 # Tables
 
+To create a simple table, use the `table` and `tabular` environments as shown below:
+```latex
+\begin{table}[h!]
+    \centering
+    \begin{tabular}{ll}
+        \toprule
+        \textbf{Column 1} & \textbf{Column 2} \\
+        \midrule
+        Data 1 & Data 2 \\
+        More Data 1 & More Data 2 \\
+        Even More Data 1 & Even More Data 2 \\
+        Dummy Data 1 & Dummy Data 2 \\
+        Another Data 1 & Another Data 2 \\
+        \bottomrule
+    \end{tabular}
+    \caption{This is the Caption}
+    \label{my_table}
+\end{table}
+```
+
+- `\toprule`, `\midrule`, and `\bottomrule` are used for formatting the table lines.
+- `\textbf{}` is used to bold the text in the headers.
+
+If you want a table from a file on your pc, this is how you would go about doing that:
+```latex
+\begin{table}[h]
+    \centering
+    \begin{tabular}{cccc} % Adjust the number of 'c's based on the number of columns
+        \toprule
+        \textbf{Column 1} & 
+        \textbf{Column 2} & 
+        \textbf{Column 3} & 
+        \textbf{Column 4} \\
+        \midrule
+        \csvreader[head to column names, late after line=\\]{data.csv}{} % change the file path
+        {\csvcoli & \csvcolii & \csvcoliii & \csvcoliv} % extend this roman numeral pattern to suit the amount of columns in your file
+        \bottomrule
+    \end{tabular}
+    \caption{This is my caption}
+    \label{table_from_file}
+\end{table}
+```
+- The `csvreader` package is used to read data from the CSV file. 
+- The columns are formatted to include mathematical notation and units using `$\Delta P_{\text{avg}}$`, `$\Delta P_{\text{fin}}$`, and `$\Delta P_{\text{max}}$`. 
+- `\begin{tabular}[c]{@{}c@{}}` is used to allow for multi-line headers in the columns. 
+**Adjustments Based on Your CSV File: **
+
+- Column Count and Headers: Adjust the number of `c`s in the `\begin{tabular}{cccc}` line to match the number of columns in your CSV file. 
+- Column Names: Modify the `\textbf{}` and `\begin{tabular}[c]{@{}c@{}}` lines to match the headers in your CSV file. 
+
+
+
+
