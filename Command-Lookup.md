@@ -21,5 +21,21 @@ this custom command is shorthand for this default syntax, you may prefer if this
 
 # Math
 
+To use math, you should encase all math in either an align or an equation environment. The `&` denotes a point in your equation where you want above and below to align. Usually it looks cleaner if your equations are neatly aligned by their `=` sign.
+```latex
+\begin{equation}
+    LHS = RHS
+\end{equation}
+
+% or, for multiple lines 
+\begin{align}
+    LHS &= RHS \\
+    LHS &= RHS \\
+    LHS &= RHS
+\end{align}
+
+
+```
+
 # Tables
 
