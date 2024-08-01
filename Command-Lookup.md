@@ -101,6 +101,14 @@ If you want a table from a file on your pc, this is how you would go about doing
 - Column Count and Headers: Adjust the number of `c`s in the `\begin{tabular}{cccc}` line to match the number of columns in your CSV file. 
 - Column Names: Modify the `\textbf{}` and `\begin{tabular}[c]{@{}c@{}}` lines to match the headers in your CSV file. 
 
+# Code
+
+## inline code
+`code{}`
+eg `we used the \code{print()} function`
+
+## code blocks
+`\codeblock{language}{caption}{label}{filepath}`
 
 
 
