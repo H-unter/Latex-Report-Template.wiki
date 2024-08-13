@@ -51,6 +51,8 @@ If you want a multi-line environment where you label some of the lines, you can 
 
 # Tables
 
+## Simple table
+
 To create a simple table, use the `table` and `tabular` environments as shown below:
 ```latex
 \begin{table}[h!]
@@ -73,6 +75,10 @@ To create a simple table, use the `table` and `tabular` environments as shown be
 
 - `\toprule`, `\midrule`, and `\bottomrule` are used for formatting the table lines.
 - `\textbf{}` is used to bold the text in the headers.
+
+## CSV tables
+
+### Standard 
 
 If you want a table from a file on your pc, this is how you would go about doing that:
 ```latex
@@ -100,6 +106,28 @@ If you want a table from a file on your pc, this is how you would go about doing
 
 - Column Count and Headers: Adjust the number of `c`s in the `\begin{tabular}{cccc}` line to match the number of columns in your CSV file. 
 - Column Names: Modify the `\textbf{}` and `\begin{tabular}[c]{@{}c@{}}` lines to match the headers in your CSV file. 
+
+### Multi-line headers 
+
+Use this code if your column names are really large and you want them to overflow to the next line.
+
+```latex
+\begin{table}[h]
+    \centering
+    \begin{tabular}{ccc} % Adjust the widths as needed
+        \toprule
+        \begin{tabular}[c]{@{}c@{}}SNR \\ (dB)\end{tabular} & 
+        \begin{tabular}[c]{@{}c@{}}Error Count \\ Per $10^8$ Trials\end{tabular} &
+        \begin{tabular}[c]{@{}c@{}}Error Rate\end{tabular} \\
+        \midrule
+        \csvreader[head to column names, late after line=\\]{../code/snr_vs_error_rate.csv}{}
+        {\csvcoli & \csvcolii & \csvcoliii}
+        \bottomrule
+    \end{tabular}
+    \caption{Table of results - SNR}
+    \label{table_from_file}
+\end{table}
+```
 
 # Code
 
