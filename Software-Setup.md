@@ -9,7 +9,7 @@ Here is a [YouTube playlist](https://www.youtube.com/playlist?list=PLHXZ9OQGMqxc
 
 # Visual studio code (local)
 
-## Helpful Videos
+## Helpful Videos (optional)
 
 here are a couple nice resources:
 
@@ -17,6 +17,23 @@ here are a couple nice resources:
 
 
 [More comprehensive guide if you have the time](https://www.youtube.com/watch?v=vIImoKpKWIo&ab_channel=VincentCodesFinance)
+
+## Setting it up
+
+- [MikTex: ](https://miktex.org/download) open the MikTex Console after installation and go to `Updates > Check for updates > Update now`
+- [Strawberry Perl: ](https://strawberryperl.com/) head to `Latest Release: ` and look for the `MSI` which will install it nicely using a wizard.  It looks dodgy but trust its safe, it is a well liked distribution of a popular programming language, Perl
+
+Open up VScode and go to extensions, or use the `Ctrl + Shift + X` shortcut , type in `latex workshop` and install the one by James Yu. Optionally, you can also install `LaTeX Utilities` by tecosaur, it gives you nice things like word counts.
+
+## Nice stuff to set up
+
+A lot of the settings you would set up to make your report writing easier make working with normal code a bit worse, namely, enabling word wrap (so you don't have to spam enter when writing reports)
+
+You can keep your settings to a "profile" in vscode, by clicking the cog in the bottom left and going to `profile > New Profile..` and unchecking everything except for settings (as the settings are the only thing you want to seperate from your default profile).
+
+## Word wrap
+
+`File > Preferences > Settings > Editor: Word Wrap` and select on
 
 
 ## Cleaning up Explorer Bar
