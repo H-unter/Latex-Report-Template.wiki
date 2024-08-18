@@ -29,7 +29,7 @@ Open up VScode and go to extensions, or use the `Ctrl + Shift + X` shortcut , ty
 
 A lot of the settings you would set up to make your report writing easier make working with normal code a bit worse, namely, enabling word wrap (so you don't have to spam enter when writing reports)
 
-You can keep your settings to a "profile" in vscode, by clicking the cog in the bottom left and going to `profile > New Profile..` and unchecking everything except for settings (as the settings are the only thing you want to seperate from your default profile).
+You can keep your settings to a "profile" in vscode, by clicking the cog in the bottom left and going to `profile > New Profile..` and unchecking everything except for settings (as the settings are the only thing you want to seperate from your default profile). This is completely optional though.
 
 ## Word wrap
 
