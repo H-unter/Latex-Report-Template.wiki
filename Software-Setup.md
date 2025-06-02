@@ -51,5 +51,7 @@ I configure it to ignore the file types I always ignore. For me I have added the
 **/*.synctex.gz
 **/*.synctex(busy)
 **/*.toc
+**/*.blg
+**/*.bbl
 ```
 
